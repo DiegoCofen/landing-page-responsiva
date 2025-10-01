@@ -1,0 +1,432 @@
+/* Tela de boas-vindas */
+#tela-inicial {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+/* Vídeo centralizado */
+#video-inicial {
+  max-width: 80%;
+  max-height: 60%;
+  margin-bottom: 20px;
+  border-radius: 8px; /* opcional, deixa cantos arredondados */
+}
+
+#tela-inicial button {
+  padding: 10px 40px;
+  font-size: 1.2em;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #d84b14, #eca623); /* degrade horizontal */
+  color: white;
+  font-weight: bold;
+  transition: background 0.5s ease;
+}
+
+#tela-inicial button:hover {
+  background: linear-gradient(90deg, #f00c05, #f18306); /* inverte degrade no hover */
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #c0c0c0, #000000,#000000, #6e6e6e); /* gradiente preto para cinza escuro */
+  color: #fff; /* ajusta texto para não sumir */
+}
+
+
+/* Container do menu */
+header {
+  background-color: rgb(0, 0, 0);
+  color: rgb(77, 77, 77);
+  padding: 20px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  margin-left: 100px;
+  gap: 230px;
+}
+
+.menu a {
+  margin-left: -100px;
+  display: flex;
+  align-items: center;
+  gap: 100px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.menu a img.menu-icon {
+  alignment-baseline: 60px;
+  width: 130px;
+  height: auto;
+}
+
+
+.menu a:hover {
+  color: orange;
+  text-decoration: underline;
+}
+
+
+/* Centraliza todo o conteúdo do header */
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin: 40px auto;
+  max-width: 90%;
+  padding: 20px;
+}
+
+/* Estiliza o conteúdo da section de jogos */
+.jogos-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+  
+}
+
+/* Para deixar os botões dos jodos legais */
+.jogo button {
+  padding: 10px 20px;
+  font-size: 1.2em;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #d84b14, #eca623); /* degrade horizontal */
+  color: white;
+  font-weight: bold;
+  transition: background 0.5s ease;
+}
+
+.jogo button:hover {
+  background: linear-gradient(90deg, #f00c05, #f18306); /* inverte degrade no hover */
+}
+
+/* Nome jogos feitos por mim  e os titulos de cada tag, concept,  pixelart etc */
+.legenda { 
+  text-align: center;
+  font-size: 150%;
+  font-weight: bolder;
+  color: white;
+  margin-top: -2%;
+  width: 400px;
+  margin-left: 585px;
+  background: linear-gradient(90deg, #000000, #636363, #000000); /* degrade horizontal */
+  padding: 0%;
+  border-radius: 200px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Para deixar cada jogo de um tamanho legal */
+.jogo {
+  width: 300px;
+  text-align: center;
+  background: linear-gradient(90deg, #000000, #636363, #000000);
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Limita a largura da imagem e centraliza */
+#jogos img {
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* Ajuste para os parágrafos */
+#jogos p {
+  margin: 5px 0;
+  font-size: 1.1em;
+  line-height: 1.5;
+  margin: 0 auto;
+}
+
+/* Parte de concept */
+.concept { 
+  text-align: center;
+  font-size: 150%;
+  font-weight: bolder;
+  color: white;
+  margin-top: 2%;
+  width: 1400px;
+  margin-left: 100px;
+  background: linear-gradient(90deg, #000000, #636363, #000000); /* degrade horizontal */
+  padding: px;
+  border-radius: 200px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Container das imagens de concept */
+.imagem {
+  display: flex;
+  justify-content: center;   /* centraliza no eixo horizontal */
+  gap: 20px;                 /* espaço entre as imagens */
+  flex-wrap: wrap;           /* quebra linha se tiver muitas imagens */
+  margin-top: 20px;
+}
+
+/* Container das imagens de pixelart */
+.imagempixel {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+/* Miniaturas */
+.miniatura {
+  width: 300px;       /* todas ficam iguais */
+  height: 300px;       /* mantém proporção correta */
+  object-fit: cover;
+  cursor: pointer;
+  border-radius: 10px;
+  margin: 10px;
+  transition: transform 0.2s ease;
+  object-fit: cover;  /* garante que preencha a caixinha */
+}
+
+
+.miniatura:hover {
+  transform: scale(1.05);
+}
+
+
+/* Estilo do pop-up */
+.popup {
+  display: none;
+  position: fixed;
+  z-index: 99999;
+  padding-top: 50px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.9);
+}
+
+/* Imagem dentro do pop-up */
+.popup-conteudo {
+  margin: auto;
+  display: block;
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 10px;
+}
+
+/* Botão de fechar */
+.fechar {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.fechar:hover {
+  color: orange;
+}
+
+/* Parte PixelArte */
+.PixelArt { 
+  text-align: center;
+  font-size: 150%;
+  font-weight: bolder;
+  color: white;
+  margin-top: 2%;
+  width: 1400px;
+  margin-left: 100px;
+  background: linear-gradient(90deg, #000000, #636363, #000000); /* degrade horizontal */
+  padding: px;
+  border-radius: 200px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.imagempixel {
+  height: auto;
+  margin: 0 auto;
+  text-align: center;
+  margin-top: 2px;
+  width: 1400px;
+  margin-left: 50px;
+}
+
+/* Miniatura ajustada para ter mesmo tamanho dos jogos */
+.miniatura {
+  width: 300px;
+  height: auto;
+  cursor: pointer;
+  border-radius: 10px;
+  margin-left: 80px;
+  transition: transform 0.2s ease;
+}
+.miniatura:hover {
+  transform: scale(1.05);
+}
+
+/* Estilo do pop-up */
+.popup {
+  display: none;
+  position: fixed;
+  z-index: 99999;
+  padding-top: 50px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.9);
+}
+
+/* Imagem dentro do pop-up */
+.popup-conteudo {
+  margin: auto;
+  display: block;
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 10px;
+}
+
+/* Botão de fechar */
+.fechar {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.fechar:hover {
+  color: orange;
+}
+
+.Sobre { 
+  text-align: center;
+  font-size: 150%;
+  font-weight: bolder;
+  color: white;
+  margin-top: 2%;
+  width: 1400px;
+  margin-left: 100px;
+  background: linear-gradient(90deg, #000000, #636363, #000000); /* degrade horizontal */
+  padding: px;
+  border-radius: 200px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.mensagem {
+  text-align: center;
+  background: #000000;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 1020px; /* ajusta a largura máxima */
+  margin: 0 auto; /* centraliza horizontalmente */
+}
+
+
+/* Edita a section inteira */
+#contato {
+  background: linear-gradient(90deg, #e9461e, #f1a532, #e95713); /* degrade horizontal */
+  padding: 20px; /* espaçamento interno */
+  border-radius: 8px; /* bordas arredondadas */
+  text-align: center; /* centralizar texto */
+    max-width: 1030px; /* ajusta a largura máxima */
+  margin: 0 auto; /* centraliza horizontalmente */
+}
+
+/* Edita só o título h2 dentro da section */
+#contato h2 {
+  color: #000000;
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+/* Edita o parágrafo dentro da section */
+#contato p {
+  font-size: 1.1em;
+  color: #000000;
+}
+
+/* Edita os links dentro da lista */
+#contato a {
+  color: rgb(0, 4, 250);
+  text-decoration: none;
+}
+
+#contato a:hover {
+  text-decoration: underline;
+}
+
+#contato ul {
+    list-style: none; /* remove bolinhas/pontos */
+    padding: 0;
+    margin: 0;
+}
+
+
+
+
+/* Responsivo para celular */
+@media (max-width: 600px) {
+  header {
+    padding: 10px;
+  }
+
+  #jogos {
+    max-width: 100%;
+    padding: 10px;
+  }
+
+  #jogos p {
+    font-size: 1em;
+  }
+
+  #jogos img {
+    width: 90%;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-container {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  .menu-links {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+  }
+}

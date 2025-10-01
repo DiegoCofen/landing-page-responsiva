@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Studios Cofen</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Rolagem suave */
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+  <!-- Tela de Boas-Vindas -->
+  <div id="tela-inicial">
+    <video autoplay muted loop id="video-inicial">
+      <source src="cofenlogo.mp4" type="video/mp4">
+      Seu navegador não suporta vídeo HTML5.
+    </video>
+    <button onclick="entrarSite()">Entrar</button>
+  </div>
+
+  <!-- Cabeçalho -->
+  <header style="display: none;">
+    <nav class="menu">
+      <a href="#">
+        <img src="icon.png" alt="Ícone Artes" class="menu-icon">
+      </a>
+      <a href="#artes">Artes e conceitos</a>
+      <a href="#pixelart">PixelArt</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <!-- 🔹 Conteúdo principal -->
+  <main style="display: none;">
+
+    <!-- Nome jogos feitos por mim -->
+    <div class="legenda">
+      <p>JOGOS CRIADOS POR MIM</p>
+    </div>
+
+    <div class="jogos-container">
+      <!-- Jogo da esquerda -->
+      <div class="jogo">
+        <h2>Sombra da Lua</h2>
+        <img src="capa3.png" alt="Capa de Sombra da Lua" width="300">
+        <p><strong>Início:</strong> Setembro de 2025</p>
+        <p><strong>Término:</strong> ???</p>
+        <p><strong>Engine:</strong> RPG Maker MV</p>
+        <p><strong>Resumo:</strong> Em desenvolvimento.</p>
+        <button>Jogar</button>
+      </div>
+
+      <!-- Cursed Lands -->
+      <div class="jogo">
+        <h2>Cursed Lands</h2>
+        <img src="capa2.png" alt="Capa do jogo Cursed Lands" width="300">
+        <p><strong>Início:</strong> Setembro de 2024</p>
+        <p><strong>Término:</strong> Julho de 2025</p>
+        <p><strong>Engine:</strong> RPG Maker MV</p>
+        <p><strong>Resumo:</strong> Um guerreiro investiga portais demoníacos em uma terra distante, enfrentando segredos do passado e a fúria do destino.</p>
+        <a href="https://studioscofen.itch.io/cursedlands" target="_blank">
+          <button>Jogar</button>
+        </a>
+      </div>
+
+      <!-- Jogo da direita -->
+      <div class="jogo">
+        <h2>M.I.A Caso Arquivado</h2>
+        <img src="capa4.png" alt="Capa de M.I.A Caso Arquivado" width="300">
+        <p><strong>Início:</strong> Janeiro de 2026</p>
+        <p><strong>Término:</strong> ???</p>
+        <p><strong>Engine:</strong> RPG Maker MV</p>
+        <p><strong>Resumo:</strong> Projeto futuro</p>
+        <button>Jogar</button>
+      </div>
+    </div>
+
+    <!-- Artes e conceitos -->
+    <div id="artes" class="concept">
+      <p>ARTES E CONCEITOS</p>
+    </div>
+
+    <div class="imagem">
+      <img src="conceito_dreike.png" alt="Conceito Dreike" class="miniatura">
+      <img src="dreike.png" alt="Arte Conceito" class="miniatura">
+      <img src="dreikehourem.png" alt="DreikeHourem" class="miniatura">
+      <img src="dreikeespada.png" alt="DreikeEspada" class="miniatura">
+      <img src="dreikes.png" alt="DreikeS" class="miniatura">
+      <img src="epifaneazx.png" alt="EpifâneaZX" class="miniatura">
+      <img src="epifanea.png" alt="Epifânea" class="miniatura">
+      <img src="epifaneax.png" alt="EpifâneaX" class="miniatura">
+      <img src="evan1.png" alt="Evan1" class="miniatura">
+      <img src="evan.png" alt="Evan" class="miniatura">
+      <img src="evan2.png" alt="Evan2" class="miniatura">
+      <img src="evan8.png" alt="Evan8" class="miniatura">
+    </div>
+
+    <!-- PixelArt -->
+    <div id="pixelart" class="PixelArt">
+      <p>PixelArt</p>
+    </div>
+
+    <div class="imagempixel">
+      <img src="dreikepixel.png" alt="Pixel Art" class="miniatura">
+      <img src="dreikepixel1.png" alt="Pixel Art" class="miniatura">
+      <img src="dreikepixel2.png" alt="Pixel Art" class="miniatura">
+      <img src="sv_diango.png" alt="Pixel Art" class="miniatura">
+      <img src="sv_diango1.png" alt="Pixel Art" class="miniatura">
+      <img src="sv_diango2.png" alt="Pixel Art" class="miniatura">
+      <img src="epi.png" alt="Pixel Art" class="miniatura">
+      <img src="epi1.png" alt="Pixel Art" class="miniatura">
+      <img src="epi2.png" alt="Pixel Art" class="miniatura">
+    </div>
+
+    <!-- POPUP ÚNICO -->
+    <div id="popup" class="popup">
+      <span class="fechar">&times;</span>
+      <img class="popup-conteudo" id="imagem-ampliada">
+    </div>
+
+    <!-- Sobre -->
+    <div id="sobre" class="Sobre">
+      <h2>Sobre</h2>
+    </div>
+    <p class="mensagem">
+  Sou Diego Oliveira, conhecido também como Cofen, um desenvolvedor indie apaixonado por RPGs e narrativas imersivas.<br>
+  Trabalho na criação de jogos que combinam fantasia medieval, ação e emoção, sempre buscando conectar jogadores a histórias épicas e personagens marcantes.<br><br>
+
+  Além do desenvolvimento de sistemas no RPG Maker e Unity, também produzo artes conceituais, pixelart, sprites, trilhas sonoras e roteiros 
+  originais — cuidando de cada detalhe para que o universo seja único e envolvente.<br><br>
+
+  Meu objetivo é mostrar que, mesmo como desenvolvedor solo, é possível criar mundos capazes de emocionar e inspirar.<br>
+  Cada projeto é uma jornada, e quero que você faça parte dela.
+</p>
+
+
+    <!-- Contato -->
+    <section id="contato">
+      <h2>Entre em Contato</h2>
+      <p>Você pode me encontrar nas redes sociais ou enviar um email:</p>
+      <ul>
+        <li>Email: <a href="mailto:cofenstudios@gmail.com">cofenstudios@gmail.com</a></li>
+        <li>Instagram: <a href="https://www.instagram.com/dcofen_artes/" target="_blank">D.Cofen Artes</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer style="display: none;">
+    <p>&copy; 2025 D.Cofen Artes. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
